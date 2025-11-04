@@ -6,7 +6,13 @@
       "source": "^/odata/v4/business-partner/(.*)$",
       "target": "/odata/v4/business-partner/$1",
       "destination": "DEV_FRONT_DEST",
-      "authenticationType": "xsuaa"   
+      "authenticationType": "xsuaa"
+    },
+    {
+      "source": "^/odata/v4/my-purchase-order/(.*)$",
+      "target": "/odata/v4/my-purchase-order/$1",
+      "destination": "DEV_FRONT_DEST",
+      "authenticationType": "xsuaa"
     }
   ]
 }
