@@ -1,0 +1,14 @@
+{
+  "xsappname": "frontend-app-xsuaa",
+  "tenant-mode": "dedicated",
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.Display",
+      "description": "Display data"
+    }
+  ],
+  "authorities": [],
+  "oauth2-configuration": {
+    "redirect-uris": ["https://*.cfapps.*.hana.ondemand.com/**"]
+  }
+}

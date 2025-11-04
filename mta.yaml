@@ -1,0 +1,27 @@
+ID: frontend-app
+_schema-version: "3.2"
+version: 1.0.0
+
+modules:
+  - name: frontend-approuter
+    type: approuter.nodejs
+    path: .
+    parameters:
+      memory: 128M
+    requires:
+      - name: uaa_frontend_app
+      - name: dest_frontend_app
+
+resources:
+  - name: uaa_frontend_app
+    type: org.cloudfoundry.managed-service
+    parameters:
+      service: xsuaa
+      service-plan: application
+      path: ./xs-security.json
+
+  - name: dest_frontend_app
+    type: org.cloudfoundry.managed-service
+    parameters:
+      service: destination
+      service-plan: lite

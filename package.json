@@ -1,0 +1,12 @@
+{
+  "name": "frontend-app",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node node_modules/@sap/approuter/approuter.js",
+    "deploy": "cf deploy gen/frontend-app.mtar",
+    "build": "mbt build -t gen --mtar frontend-app.mtar"
+  },
+  "dependencies": {
+    "@sap/approuter": "^18"
+  }
+}
